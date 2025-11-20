@@ -1,0 +1,1 @@
+var json_132KVHUSSAINSAGAR33KVINDIRAPARKHSSIII_AB_Switch_72 = {"type":"FeatureCollection","name":"132KVHUSSAINSAGAR33KVINDIRAPARKHSSIII_AB_Switch_72","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","Label":"AB"},"geometry":{"type":"Point","coordinates":[78.468059,17.411377]}}]}

@@ -1,0 +1,1 @@
+var json_132KVHUSSAINSAGAR33KVHUSSAINSAGARLAKEVIEW_Double_Pole_Structure_88 = {"type":"FeatureCollection","name":"132KVHUSSAINSAGAR33KVHUSSAINSAGARLAKEVIEW_Double_Pole_Structure_88","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[]}
